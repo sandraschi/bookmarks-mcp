@@ -1,1 +1,0 @@
-('D:\\Dev\\repos\\bookmarks-mcp\\build\\bookmarks-mcp-backend\\PYZ-00.pyz', [])
