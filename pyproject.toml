@@ -5,7 +5,7 @@ build-backend = "hatchling.build"
 [project]
 name = "bookmarks-mcp"
 version = "0.2.0"
-description = "FastMCP 3.3 MCP server Ã¢â‚¬â€ multi-portmanteau browser bookmark management"
+description = "FastMCP 3.3 MCP server - multi-portmanteau browser bookmark management"
 authors = [{ name = "Sandra Schipal"}]
 readme = "README.md"
 license = { text = "MIT" }
@@ -67,4 +67,3 @@ ignore = ["S101", "B008", "S110", "S101", "B008", "S110", "S112", "S106", "S101"
 [tool.ruff.format]
 quote-style = "double"
 indent-style = "space"
-
