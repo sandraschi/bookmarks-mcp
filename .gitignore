@@ -57,3 +57,6 @@ mcpb/src/
 *.bak.*
 *.bak-*
 *.bak-sync
+
+# Local symlink to mcp-central-docs (absolute path; dangling in any clone, BUG-100)
+scripts/backup-repo.ps1
