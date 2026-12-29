@@ -1,6 +1,9 @@
 
 ## [Unreleased] — 2026-06-14
 
+### Fixed
+- Log entries written in the same clock tick shared an id, and the Logs page skipped them while polling. Ids are now unique and increasing.
+
 ### Added (assfix 2026-10-02, first full pass)
 - `bookmarks_shutdown` tool (confirm-gated, DESTRUCTIVE)
 - `GET /api/capabilities` standard endpoint (+ real tool count in diagnostics)
